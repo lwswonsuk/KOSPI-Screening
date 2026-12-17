@@ -1,12 +1,12 @@
 {
-  "as_of_date": "20261215",
+  "as_of_date": "20261216",
   "financial_year": 2025,
   "financial_period_label": "2026년 3분기",
-  "generated_at": "2026-12-16T10:01:09.075551+00:00",
+  "generated_at": "2026-12-17T02:55:58.269318+00:00",
   "quote_text": "훌륭한 회사를 적정한 가격에 사는 것이, 적당한 회사를 훌륭한 가격에 사는 것보다 낫다.",
   "quote_author": "Charlie Munger",
   "universe_total": 2600,
-  "universe_passed": 434,
+  "universe_passed": 408,
   "columns": [
     "name",
     "sector_raw",
@@ -35,26 +35,26 @@
   },
   "results": [
     {
-      "stock_code": "126720",
-      "name": "수산인더스트리",
-      "sector_raw": "코스피",
-      "mktcap_eok": 2748.6264,
-      "close": 19240.0,
-      "per": 4.4418,
-      "pbr": 0.4922,
-      "roe_3y_avg": 8.7395,
-      "debt_ratio": 10.5654,
-      "div_yield": 4.6085,
-      "payout_ratio_pct": 25.9,
-      "score": 0.7075,
+      "stock_code": "098070",
+      "name": "한텍",
+      "sector_raw": "코스닥",
+      "mktcap_eok": 1639.2562,
+      "close": 14740.0,
+      "per": 4.4619,
+      "pbr": 0.9852,
+      "roe_3y_avg": 19.6861,
+      "debt_ratio": 36.3981,
+      "div_yield": 2.5438,
+      "payout_ratio_pct": 13.55,
+      "score": 0.678,
       "profile": {
-        "business": "수산 관련 식품 제조 및 유통을 주요 사업으로 영위하고 있습니다. 수산물 가공, 냉동식품 제조 등을 통해 B2B 및 B2C 시장에 제품을 공급합니다.",
-        "sector": "식품/수산가공",
-        "products": "냉동 수산물, 수산 가공식품",
+        "business": "한텍은 합성섬유 원단 및 섬유 소재를 생산하는 기업입니다. 의류, 산업용 등 다양한 분야에 필요한 고급 직물을 제조하고 공급하고 있습니다.",
+        "sector": "섬유 및 의류",
+        "products": "합성섬유 원단, 고급 직물",
         "competitors": [
-          "동원F&B",
-          "한국수산",
-          "오양"
+          "효성",
+          "대한방직",
+          "현대해상"
         ]
       }
     },
@@ -62,23 +62,23 @@
       "stock_code": "013030",
       "name": "하이록코리아",
       "sector_raw": "코스닥",
-      "mktcap_eok": 3701.0813,
-      "close": 31450.0,
-      "per": 7.1078,
-      "pbr": 0.8455,
+      "mktcap_eok": 3712.8494,
+      "close": 31550.0,
+      "per": 7.1305,
+      "pbr": 0.8482,
       "roe_3y_avg": 10.9865,
       "debt_ratio": 10.4414,
-      "div_yield": 4.2925,
+      "div_yield": 4.2789,
       "payout_ratio_pct": 30.7,
-      "score": 0.6735,
+      "score": 0.6725,
       "profile": {
-        "business": "하이록코리아는 건설기계 및 중장비 부품을 제조·판매하는 기업입니다. 유압 실린더, 펌프 등 핵심 부품을 생산하여 건설기계 업체에 공급합니다.",
+        "business": "하이록코리아는 산업용 잠금장치 및 보안 솔루션을 제조·판매하는 기업입니다. 자동차, 건설기계, 산업기계 등 다양한 분야에 필요한 잠금 제품을 공급하고 있습니다.",
         "sector": "기계·장비",
-        "products": "유압 실린더, 유압 펌프, 건설기계 부품",
+        "products": "산업용 잠금장치, 보안 하드웨어",
         "competitors": [
-          "현대두산인프라코어",
-          "볼보건설기계코리아",
-          "캐터필라"
+          "삼성전자 보안부문",
+          "케이엔에프",
+          "일진"
         ]
       }
     },
@@ -86,19 +86,19 @@
       "stock_code": "092230",
       "name": "KPX홀딩스",
       "sector_raw": "코스피",
-      "mktcap_eok": 3672.3924,
-      "close": 93000.0,
-      "per": 5.592,
-      "pbr": 0.5995,
+      "mktcap_eok": 3542.0817,
+      "close": 89700.0,
+      "per": 5.3936,
+      "pbr": 0.5782,
       "roe_3y_avg": 7.6276,
       "debt_ratio": 9.6182,
-      "div_yield": 5.6451,
+      "div_yield": 5.8528,
       "payout_ratio_pct": 26.1,
-      "score": 0.667,
+      "score": 0.6696,
       "profile": {
-        "business": "KPX홀딩스는 에너지 및 화학 산업에 투자하는 지주회사입니다. 석유화학, 정유, 에너지 등 다양한 에너지 관련 사업을 영위하고 있습니다.",
-        "sector": "에너지/화학",
-        "products": "석유화학제품, 정유제품",
+        "business": "KPX홀딩스는 석유화학 및 에너지 관련 사업을 영위하는 기업입니다. 석유 정제, 화학제품 생산 등 에너지 산업의 상류 및 중류 부문에서 사업을 운영하고 있습니다.",
+        "sector": "에너지/석유화학",
+        "products": "석유제품, 석유화학제품",
         "competitors": [
           "SK이노베이션",
           "GS칼텍스",
@@ -107,42 +107,18 @@
       }
     },
     {
-      "stock_code": "071280",
-      "name": "로체시스템즈",
-      "sector_raw": "코스닥",
-      "mktcap_eok": 1462.3552,
-      "close": 9560.0,
-      "per": 8.133,
-      "pbr": 0.968,
-      "roe_3y_avg": 9.7063,
-      "debt_ratio": 20.1084,
-      "div_yield": 0.5231,
-      "payout_ratio_pct": 6.24,
-      "score": 0.6655,
-      "profile": {
-        "business": "로체시스템즈는 반도체 및 디스플레이 제조 장비, 자동화 시스템을 개발·제조하는 기업입니다. 반도체 공정 장비와 LCD/OLED 디스플레이 제조 장비를 주요 사업으로 영위하고 있습니다.",
-        "sector": "반도체/디스플레이 장비",
-        "products": "반도체 제조 장비, 디스플레이 제조 장비, 자동화 시스템",
-        "competitors": [
-          "비나콘",
-          "쌍방울",
-          "미래컴퍼니"
-        ]
-      }
-    },
-    {
       "stock_code": "091700",
       "name": "파트론",
       "sector_raw": "코스닥",
-      "mktcap_eok": 1885.0,
-      "close": 3770.0,
-      "per": 5.0183,
-      "pbr": 0.3656,
+      "mktcap_eok": 1965.0,
+      "close": 3930.0,
+      "per": 5.2313,
+      "pbr": 0.3811,
       "roe_3y_avg": 8.3327,
       "debt_ratio": 45.4075,
-      "div_yield": 8.1369,
+      "div_yield": 7.8056,
       "payout_ratio_pct": 45.5,
-      "score": 0.6651,
+      "score": 0.6621,
       "profile": {
         "business": "파트론은 자동차 부품 및 관련 제품을 제조·공급하는 기업입니다. 자동차 산업의 주요 부품 공급업체로서 OEM 및 애프터마켓 시장에 제품을 납품합니다.",
         "sector": "자동차 부품",
@@ -155,50 +131,26 @@
       }
     },
     {
-      "stock_code": "003100",
-      "name": "선광",
-      "sector_raw": "코스닥",
-      "mktcap_eok": 1309.44,
-      "close": 19840.0,
-      "per": 4.9337,
-      "pbr": 0.3209,
-      "roe_3y_avg": 5.5609,
-      "debt_ratio": 27.8005,
-      "div_yield": 2.162,
-      "payout_ratio_pct": 7.2,
-      "score": 0.6648,
+      "stock_code": "037710",
+      "name": "광주신세계",
+      "sector_raw": "코스피",
+      "mktcap_eok": 2619.9336,
+      "close": 34350.0,
+      "per": 5.6196,
+      "pbr": 0.3045,
+      "roe_3y_avg": 5.5154,
+      "debt_ratio": 48.2182,
+      "div_yield": 6.9868,
+      "payout_ratio_pct": 41.17,
+      "score": 0.662,
       "profile": {
-        "business": "선광은 금속 및 특수강 제조업체입니다. 스테인리스강, 특수강 등 고품질 금속 재료를 생산하며, 자동차, 기계, 전자 등 다양한 산업에 공급합니다.",
-        "sector": "철강/비철금속",
-        "products": "스테인리스강, 특수강, 금속재료",
+        "business": "광주신세계는 신세계그룹의 계열사로 광주 지역의 백화점 운영을 주요 사업으로 합니다. 의류, 화장품, 식품, 생활용품 등 다양한 상품을 판매하는 대형 유통 기업입니다.",
+        "sector": "유통업/백화점",
+        "products": "신세계백화점(광주점), 의류, 화장품, 식품, 생활용품",
         "competitors": [
-          "포스코",
-          "현대제철",
-          "동국제강"
-        ]
-      }
-    },
-    {
-      "stock_code": "043370",
-      "name": "피에이치에이",
-      "sector_raw": "코스닥",
-      "mktcap_eok": 2383.5,
-      "close": 11350.0,
-      "per": 3.9166,
-      "pbr": 0.3725,
-      "roe_3y_avg": 10.6313,
-      "debt_ratio": 30.1471,
-      "div_yield": 3.278,
-      "payout_ratio_pct": 16.88,
-      "score": 0.6638,
-      "profile": {
-        "business": "PHA(피에이에이)는 의약품 제조 및 판매를 주요 사업으로 하는 제약회사입니다. 일반의약품과 처방약 개발, 생산, 유통을 통해 국내 의약품 시장에서 활동하고 있습니다.",
-        "sector": "제약/의료용품",
-        "products": "의약품(일반의약품, 처방약)",
-        "competitors": [
-          "동아제약",
-          "한독",
-          "일동제약"
+          "현대백화점",
+          "롯데백화점",
+          "AK플라자"
         ]
       }
     },
@@ -206,15 +158,15 @@
       "stock_code": "041190",
       "name": "우리기술투자",
       "sector_raw": "코스닥",
-      "mktcap_eok": 3156.09,
-      "close": 3955.0,
-      "per": 2.8945,
-      "pbr": 0.3996,
+      "mktcap_eok": 3199.98,
+      "close": 4010.0,
+      "per": 2.9348,
+      "pbr": 0.4052,
       "roe_3y_avg": 19.9107,
       "debt_ratio": 20.4354,
       "div_yield": 0.0,
       "payout_ratio_pct": 0.0,
-      "score": 0.6615,
+      "score": 0.6607,
       "profile": {
         "business": "우리기술투자는 벤처캐피탈 업체로서 유망 스타트업 및 중소기업에 투자하여 수익을 창출합니다. 기술 기반 기업들의 성장 단계별 자금 조달을 지원하는 것을 주요 사업으로 합니다.",
         "sector": "금융/벤처캐피탈",
@@ -227,74 +179,50 @@
       }
     },
     {
-      "stock_code": "037710",
-      "name": "광주신세계",
-      "sector_raw": "코스피",
-      "mktcap_eok": 2665.6966,
-      "close": 34950.0,
-      "per": 5.7177,
-      "pbr": 0.3099,
-      "roe_3y_avg": 5.5154,
-      "debt_ratio": 48.2182,
-      "div_yield": 6.8669,
-      "payout_ratio_pct": 41.17,
-      "score": 0.661,
-      "profile": {
-        "business": "광주신세계는 신세계그룹의 계열사로 광주지역을 중심으로 백화점 사업을 영위하고 있습니다. 의류, 화장품, 식품 등 다양한 상품을 취급하는 유통 업체입니다.",
-        "sector": "유통업 / 백화점",
-        "products": "신세계백화점",
-        "competitors": [
-          "현대백화점",
-          "롯데백화점",
-          "AK플라자"
-        ]
-      }
-    },
-    {
-      "stock_code": "011200",
-      "name": "HMM",
-      "sector_raw": "코스피",
-      "mktcap_eok": 209870.4483,
-      "close": 22250.0,
-      "per": 6.8158,
-      "pbr": 0.7914,
-      "roe_3y_avg": 8.348,
-      "debt_ratio": 26.1939,
-      "div_yield": 3.1461,
-      "payout_ratio_pct": 35.15,
-      "score": 0.6591,
-      "profile": {
-        "business": "HMM(현대상선)은 국내 최대 규모의 해운사로 컨테이너선 운영을 통해 국제 해상운송 서비스를 제공합니다. 글로벌 주요 해운로에서 대형 컨테이너선을 운영하며 해상물류 사업을 영위하고 있습니다.",
-        "sector": "운송/해운",
-        "products": "컨테이너 해상운송 서비스",
-        "competitors": [
-          "SM Line",
-          "CMA CGM",
-          "MSC"
-        ]
-      }
-    },
-    {
-      "stock_code": "066620",
-      "name": "국보디자인",
+      "stock_code": "071280",
+      "name": "로체시스템즈",
       "sector_raw": "코스닥",
-      "mktcap_eok": 1590.0,
-      "close": 21200.0,
-      "per": 3.8696,
-      "pbr": 0.5108,
-      "roe_3y_avg": 14.7541,
-      "debt_ratio": 44.2698,
-      "div_yield": 2.1277,
-      "payout_ratio_pct": 8.5,
-      "score": 0.6586,
+      "mktcap_eok": 1570.9611,
+      "close": 10270.0,
+      "per": 8.737,
+      "pbr": 1.0398,
+      "roe_3y_avg": 9.7063,
+      "debt_ratio": 20.1084,
+      "div_yield": 0.487,
+      "payout_ratio_pct": 6.24,
+      "score": 0.6593,
       "profile": {
-        "business": "국보디자인은 인테리어 및 건축 디자인 관련 사업을 영위하는 기업입니다. 공간 디자인, 시공, 감리 등 통합적인 서비스를 제공합니다.",
-        "sector": "건설/인테리어",
-        "products": "인테리어 디자인, 공간 설계 및 시공",
+        "business": "로체시스템즈는 반도체 및 디스플레이 제조 장비 부품을 공급하는 기업입니다. 진공, 열처리, 화학 기상 증착 등 반도체 생산 공정에 필요한 핵심 부품을 개발·제조합니다.",
+        "sector": "반도체/장비 부품",
+        "products": "반도체 제조 장비 부품, 프로세스 챔버, 열교환기",
         "competitors": [
-          "HJ하이드",
-          "스타일크루",
-          "한실"
+          "원익QnC",
+          "KC코트렐",
+          "파이오니아"
+        ]
+      }
+    },
+    {
+      "stock_code": "014580",
+      "name": "태경비케이",
+      "sector_raw": "코스피",
+      "mktcap_eok": 885.4175,
+      "close": 3210.0,
+      "per": 4.0275,
+      "pbr": 0.4301,
+      "roe_3y_avg": 10.8277,
+      "debt_ratio": 63.5622,
+      "div_yield": 4.6724,
+      "payout_ratio_pct": 17.3,
+      "score": 0.6575,
+      "profile": {
+        "business": "태경비케이는 비케이(BK) 브랜드로 알려진 식품 제조업체입니다. 주로 유제품, 요구르트 등의 낙농 제품을 생산·판매하고 있습니다.",
+        "sector": "식품음료",
+        "products": "BK 요구르트, 유제품",
+        "competitors": [
+          "남양유업",
+          "서울우유",
+          "풀무원"
         ]
       }
     },
@@ -302,10 +230,10 @@
       "stock_code": "213420",
       "name": "덕산네오룩스",
       "sector_raw": "코스닥",
-      "mktcap_eok": 4665.7785,
-      "close": 18790.0,
-      "per": 9.2978,
-      "pbr": 0.9379,
+      "mktcap_eok": 4655.8461,
+      "close": 18750.0,
+      "per": 9.278,
+      "pbr": 0.9359,
       "roe_3y_avg": 11.1206,
       "debt_ratio": 24.694,
       "div_yield": 0.0,
@@ -326,23 +254,47 @@
       "stock_code": "317450",
       "name": "명인제약",
       "sector_raw": "코스피",
-      "mktcap_eok": 6226.9,
-      "close": 42650.0,
-      "per": 7.4641,
-      "pbr": 0.7956,
+      "mktcap_eok": 6102.8,
+      "close": 41800.0,
+      "per": 7.3153,
+      "pbr": 0.7798,
       "roe_3y_avg": 12.8204,
       "debt_ratio": 9.9307,
-      "div_yield": 3.517,
+      "div_yield": 3.5885,
       "payout_ratio_pct": 26.89,
-      "score": 0.6557,
+      "score": 0.657,
       "profile": {
-        "business": "명인제약은 의약품 제조 및 판매를 주요 사업으로 하는 제약회사입니다. 일반의약품과 전문의약품을 개발·생산하여 국내 시장을 중심으로 판매하고 있습니다.",
-        "sector": "제약/바이오",
-        "products": "소화제, 감기약 등 일반의약품",
+        "business": "명인제약은 의약품 제조 및 판매를 주력사업으로 하는 제약회사입니다. 일반의약품과 처방약을 중심으로 의약품을 개발·생산하고 있습니다.",
+        "sector": "제약/의료",
+        "products": "감기약, 소화제 등 일반의약품",
         "competitors": [
-          "동화약품",
+          "동아제약",
           "종로제약",
-          "광동제약"
+          "한올바이오파마"
+        ]
+      }
+    },
+    {
+      "stock_code": "011200",
+      "name": "HMM",
+      "sector_raw": "코스피",
+      "mktcap_eok": 213171.7812,
+      "close": 22600.0,
+      "per": 6.923,
+      "pbr": 0.8039,
+      "roe_3y_avg": 8.348,
+      "debt_ratio": 26.1939,
+      "div_yield": 3.0973,
+      "payout_ratio_pct": 35.15,
+      "score": 0.657,
+      "profile": {
+        "business": "HMM(현대상선)은 국내 최대 규모의 해운사로 컨테이너선 운영을 통해 국제 해상운송 서비스를 제공합니다. 글로벌 주요 해운로에서 대형 컨테이너선을 운영하며 해상물류 사업을 영위하고 있습니다.",
+        "sector": "운송/해운",
+        "products": "컨테이너 해상운송 서비스",
+        "competitors": [
+          "SM Line",
+          "CMA CGM",
+          "MSC"
         ]
       }
     },
@@ -350,95 +302,47 @@
       "stock_code": "015750",
       "name": "성우하이텍",
       "sector_raw": "코스닥",
-      "mktcap_eok": 4448.0,
-      "close": 5560.0,
-      "per": 2.3008,
-      "pbr": 0.2924,
+      "mktcap_eok": 4408.0,
+      "close": 5510.0,
+      "per": 2.2801,
+      "pbr": 0.2898,
       "roe_3y_avg": 10.3736,
       "debt_ratio": 68.2005,
-      "div_yield": 3.5967,
+      "div_yield": 3.6293,
       "payout_ratio_pct": 9.48,
-      "score": 0.6552,
+      "score": 0.6553,
       "profile": {
-        "business": "성우하이텍은 반도체 및 전자부품 제조업체입니다. 고주파 부품, RF 부품 등 통신 및 방위사업 관련 전자부품을 생산하고 있습니다.",
-        "sector": "반도체/전자부품",
-        "products": "RF 부품, 고주파 부품, 통신용 전자부품",
+        "business": "성우하이텍은 반도체 및 전자부품 제조 기업으로, 집적회로(IC) 패키징, 반도체 소재 및 부품을 생산합니다. 주로 디스플레이, 통신, 자동차 등 다양한 산업에 필요한 반도체 관련 제품을 공급합니다.",
+        "sector": "반도체 및 전자부품",
+        "products": "IC 패키징, 반도체 부품, 전자재료",
         "competitors": [
-          "이오테크",
-          "케이씨티",
-          "한화큐셀"
+          "LG인notek",
+          "SK하이닉스",
+          "삼성전자"
         ]
       }
     },
     {
-      "stock_code": "014580",
-      "name": "태경비케이",
-      "sector_raw": "코스피",
-      "mktcap_eok": 922.6547,
-      "close": 3345.0,
-      "per": 4.1969,
-      "pbr": 0.4481,
-      "roe_3y_avg": 10.8277,
-      "debt_ratio": 63.5622,
-      "div_yield": 4.4838,
-      "payout_ratio_pct": 17.3,
-      "score": 0.6548,
-      "profile": {
-        "business": "태경비케이는 비케이(BK) 브랜드로 알려진 식품 제조업체입니다. 주로 유제품, 요구르트 등의 낙농 제품을 생산·판매하고 있습니다.",
-        "sector": "식품음료",
-        "products": "BK 요구르트, 유제품",
-        "competitors": [
-          "남양유업",
-          "서울우유",
-          "풀무원"
-        ]
-      }
-    },
-    {
-      "stock_code": "264450",
-      "name": "유비쿼스",
+      "stock_code": "330730",
+      "name": "스톤브릿지벤처스",
       "sector_raw": "코스닥",
-      "mktcap_eok": 1589.7394,
-      "close": 10840.0,
-      "per": 5.8723,
-      "pbr": 0.8113,
-      "roe_3y_avg": 13.2868,
-      "debt_ratio": 13.1248,
-      "div_yield": 4.3359,
-      "payout_ratio_pct": 28.66,
-      "score": 0.6512,
+      "mktcap_eok": 905.3368,
+      "close": 4930.0,
+      "per": 6.8092,
+      "pbr": 0.8463,
+      "roe_3y_avg": 7.1604,
+      "debt_ratio": 18.7791,
+      "div_yield": 5.8001,
+      "payout_ratio_pct": 47.26,
+      "score": 0.654,
       "profile": {
-        "business": "유비쿼스는 반도체 및 디스플레이 관련 소재·부품을 공급하는 기업입니다. 첨단 전자제품 제조에 필요한 핵심 소재와 부품을 개발·생산합니다.",
-        "sector": "소재·부품",
-        "products": "반도체 소재, 디스플레이 부품",
+        "business": "스톤브릿지벤처스는 벤처캐피탈 및 사모펀드 운용사로 국내 창업기업 및 중소기업에 대한 투자를 주업으로 하고 있습니다. 다양한 펀드를 통해 성장 가능성 있는 기업들에 자본을 공급하고 경영 지원을 제공합니다.",
+        "sector": "금융/투자 - 벤처캐피탈",
+        "products": "벤처펀드, 사모펀드",
         "competitors": [
-          "SK머티리얼즈",
-          "LG화학",
-          "삼성SDI"
-        ]
-      }
-    },
-    {
-      "stock_code": "004800",
-      "name": "효성",
-      "sector_raw": "코스피",
-      "mktcap_eok": 24256.8497,
-      "close": 144900.0,
-      "per": 6.562,
-      "pbr": 0.8945,
-      "roe_3y_avg": 11.4366,
-      "debt_ratio": 35.5937,
-      "div_yield": 3.446,
-      "payout_ratio_pct": 25.3,
-      "score": 0.6511,
-      "profile": {
-        "business": "효성은 화학, 중공업, 기계 등 다양한 사업 분야를 영위하는 종합 화학기업입니다. 석유화학, 합성섬유, 엔지니어링 플라스틱 등을 생산하며 산업용 소재를 공급합니다.",
-        "sector": "화학/종합화학",
-        "products": "합성섬유(스판덱스, 나일론), 엔지니어링 플라스틱, 석유화학제품",
-        "competitors": [
-          "LG화학",
-          "SK이노베이션",
-          "한화큐셀"
+          "KTB네트워크",
+          "미래에셋프라이빗",
+          "IMM인베스트먼트"
         ]
       }
     },
@@ -446,15 +350,15 @@
       "stock_code": "023160",
       "name": "태광",
       "sector_raw": "코스닥",
-      "mktcap_eok": 6237.8568,
-      "close": 24500.0,
-      "per": 7.2251,
-      "pbr": 0.9784,
+      "mktcap_eok": 6199.6658,
+      "close": 24350.0,
+      "per": 7.1809,
+      "pbr": 0.9724,
       "roe_3y_avg": 9.9678,
       "debt_ratio": 10.0029,
-      "div_yield": 2.2186,
+      "div_yield": 2.2322,
       "payout_ratio_pct": 16.0293,
-      "score": 0.6504,
+      "score": 0.6503,
       "profile": {
         "business": "태광은 합성섬유 및 화학 섬유 제조업체입니다. 폴리에스터 원사, 합성섬유 등을 생산하여 의류, 산업용 자재 등에 공급하고 있습니다.",
         "sector": "화학 섬유",
@@ -467,26 +371,50 @@
       }
     },
     {
-      "stock_code": "100250",
-      "name": "진양홀딩스",
+      "stock_code": "004800",
+      "name": "효성",
       "sector_raw": "코스피",
-      "mktcap_eok": 1920.195,
-      "close": 3005.0,
-      "per": 5.7958,
-      "pbr": 0.697,
-      "roe_3y_avg": 8.6489,
-      "debt_ratio": 13.591,
-      "div_yield": 5.8218,
-      "payout_ratio_pct": 60.7,
-      "score": 0.649,
+      "mktcap_eok": 24809.2832,
+      "close": 148200.0,
+      "per": 6.7114,
+      "pbr": 0.9149,
+      "roe_3y_avg": 11.4366,
+      "debt_ratio": 35.5937,
+      "div_yield": 3.3692,
+      "payout_ratio_pct": 25.3,
+      "score": 0.6489,
       "profile": {
-        "business": "진양홀딩스는 섬유 및 의류 제조업을 영위하는 기업입니다. 주로 원단 생산과 의류 제조를 통해 사업을 운영하고 있습니다.",
-        "sector": "섬유/의류",
-        "products": "원단, 의류 제품",
+        "business": "효성은 종합 화학기업으로 화학, 첨단소재, 엔지니어링플라스틱 등을 주력으로 하고 있습니다. 산업용 섬유, 필름, 엔지니어링 솔루션 등 다양한 화학 제품을 생산 및 판매합니다.",
+        "sector": "화학",
+        "products": "엔지니어링플라스틱, 산업용 섬유, 첨단소재, 화학제품",
         "competitors": [
-          "한섬",
-          "태영그룹",
-          "데스플레이"
+          "LG화학",
+          "SK이노베이션",
+          "롯데케미칼"
+        ]
+      }
+    },
+    {
+      "stock_code": "049430",
+      "name": "코메론",
+      "sector_raw": "코스닥",
+      "mktcap_eok": 1661.5714,
+      "close": 20800.0,
+      "per": 10.8013,
+      "pbr": 0.7122,
+      "roe_3y_avg": 9.737,
+      "debt_ratio": 3.5706,
+      "div_yield": 3.785,
+      "payout_ratio_pct": 27.88,
+      "score": 0.6478,
+      "profile": {
+        "business": "코메론은 화장품 및 뷰티 제품을 제조·판매하는 기업입니다. 스킨케어, 메이크업, 헤어케어 등 다양한 뷰티 카테고리의 제품을 생산하고 있습니다.",
+        "sector": "화장품/뷰티",
+        "products": "스킨케어, 메이크업, 헤어케어 제품",
+        "competitors": [
+          "아모레퍼시픽",
+          "LG생활건강",
+          "CP코스메틱"
         ]
       }
     },
@@ -494,15 +422,15 @@
       "stock_code": "017510",
       "name": "세명전기",
       "sector_raw": "코스닥",
-      "mktcap_eok": 926.9568,
-      "close": 6080.0,
-      "per": 6.9735,
-      "pbr": 0.9581,
+      "mktcap_eok": 925.4322,
+      "close": 6070.0,
+      "per": 6.962,
+      "pbr": 0.9565,
       "roe_3y_avg": 7.2893,
       "debt_ratio": 17.2288,
-      "div_yield": 3.6183,
+      "div_yield": 3.6243,
       "payout_ratio_pct": 26.3,
-      "score": 0.6476,
+      "score": 0.6477,
       "profile": {
         "business": "세명전기는 전기설비 및 전력기계 제조업체입니다. 변압기, 고압 개폐장치 등 전력 관련 기기를 생산하며 전력 인프라 구축에 필요한 제품을 공급합니다.",
         "sector": "전기장비 제조업",
@@ -515,74 +443,50 @@
       }
     },
     {
-      "stock_code": "330730",
-      "name": "스톤브릿지벤처스",
-      "sector_raw": "코스닥",
-      "mktcap_eok": 976.9558,
-      "close": 5320.0,
-      "per": 7.3479,
-      "pbr": 0.9132,
-      "roe_3y_avg": 7.1604,
-      "debt_ratio": 18.7791,
-      "div_yield": 5.3749,
-      "payout_ratio_pct": 47.26,
-      "score": 0.6469,
-      "profile": {
-        "business": "스톤브릿지벤처스는 벤처캐피탈 및 사모펀드 운용사로서 초기 창업기업부터 성장기업까지 다양한 단계의 기업에 투자한다. 혁신 기술 기반 스타트업과 유망 중견기업에 대한 투자를 통해 포트폴리오 가치 상승을 추구한다.",
-        "sector": "금융/투자",
-        "products": "벤처캐피탈 펀드, 사모펀드",
-        "competitors": [
-          "KB인베스트먼트",
-          "한국벤처투자",
-          "DSC인베스트먼트"
-        ]
-      }
-    },
-    {
-      "stock_code": "461300",
-      "name": "아이스크림미디어",
-      "sector_raw": "코스닥",
-      "mktcap_eok": 2316.2295,
-      "close": 17330.0,
-      "per": 4.7034,
-      "pbr": 1.1753,
-      "roe_3y_avg": 25.7315,
-      "debt_ratio": 29.4344,
-      "div_yield": 8.475,
-      "payout_ratio_pct": 39.92,
-      "score": 0.6468,
-      "profile": {
-        "business": "아이스크림미디어는 디지털 광고 및 마케팅 서비스를 제공하는 회사입니다. 모바일 광고 플랫폼과 프로그래매틱 광고 솔루션을 통해 광고주와 매체사를 연결하는 사업을 영위하고 있습니다.",
-        "sector": "광고/마케팅",
-        "products": "모바일 광고 플랫폼, 프로그래매틱 광고 솔루션",
-        "competitors": [
-          "메디온",
-          "팬엔터테인먼트",
-          "NHN"
-        ]
-      }
-    },
-    {
       "stock_code": "093050",
       "name": "LF",
       "sector_raw": "코스피",
-      "mktcap_eok": 6886.02,
-      "close": 23550.0,
-      "per": 6.1238,
-      "pbr": 0.4067,
+      "mktcap_eok": 6710.58,
+      "close": 22950.0,
+      "per": 5.9678,
+      "pbr": 0.3963,
       "roe_3y_avg": 5.2943,
       "debt_ratio": 20.9303,
-      "div_yield": 2.7107,
+      "div_yield": 2.7816,
       "payout_ratio_pct": 18.9,
-      "score": 0.6464,
+      "score": 0.6475,
       "profile": {
-        "business": "LF는 패션·뷰티 산업에서 의류, 신발, 가방 등을 기획·생산·판매하는 기업입니다. 국내 및 해외 시장에서 다양한 패션 브랜드를 운영하고 있습니다.",
-        "sector": "섬유/의류/패션",
-        "products": "LANVIN, BALENCIAGA, CELINE 등의 럭셔리 브랜드 및 의류, 신발, 액세서리",
+        "business": "LF는 패션과 뷰티 분야에서 다양한 브랜드를 보유하고 있는 종합 패션 그룹입니다. 의류, 신발, 액세서리 등을 생산 및 판매하며, 국내외 시장에서 활동하고 있습니다.",
+        "sector": "섬유/패션/뷰티",
+        "products": "LANVIN, GIVENCHY, CELINE 등의 럭셔리 브랜드 및 국내 패션 브랜드",
         "competitors": [
           "Samsung Fashion",
-          "Kolon Industries",
-          "Hyundai Glovis"
+          "Hyungji Group",
+          "Shinsegae Group"
+        ]
+      }
+    },
+    {
+      "stock_code": "100250",
+      "name": "진양홀딩스",
+      "sector_raw": "코스피",
+      "mktcap_eok": 1958.535,
+      "close": 3065.0,
+      "per": 5.9115,
+      "pbr": 0.7109,
+      "roe_3y_avg": 8.6489,
+      "debt_ratio": 13.591,
+      "div_yield": 5.7078,
+      "payout_ratio_pct": 60.7,
+      "score": 0.6474,
+      "profile": {
+        "business": "진양홀딩스는 섬유 및 의류 제조업을 영위하는 기업입니다. 주로 원단 생산과 의류 제조를 통해 사업을 운영하고 있습니다.",
+        "sector": "섬유/의류",
+        "products": "원단, 의류 제품",
+        "competitors": [
+          "한섬",
+          "태영그룹",
+          "데스플레이"
         ]
       }
     },
@@ -590,23 +494,23 @@
       "stock_code": "010690",
       "name": "화신",
       "sector_raw": "코스피",
-      "mktcap_eok": 2501.8878,
-      "close": 7200.0,
-      "per": 4.2584,
-      "pbr": 0.4063,
+      "mktcap_eok": 2446.2902,
+      "close": 7040.0,
+      "per": 4.1637,
+      "pbr": 0.3973,
       "roe_3y_avg": 12.6453,
       "debt_ratio": 98.1737,
-      "div_yield": 2.361,
+      "div_yield": 2.4147,
       "payout_ratio_pct": 8.9,
-      "score": 0.6454,
+      "score": 0.6466,
       "profile": {
-        "business": "화신은 의류 제조 및 판매를 주력으로 하는 기업입니다. 남성 정장, 캐주얼 의류 등을 생산하며 국내 의류 시장에서 오랜 역사를 가지고 있습니다.",
-        "sector": "섬유/의류",
-        "products": "남성 정장, 캐주얼 의류",
+        "business": "화신은 의류 및 패션 소매 기업으로, 백화점과 직영점 등을 통해 의류, 신발, 액세서리 등을 판매합니다. 국내 주요 백화점과 쇼핑몰에서 운영되는 브랜드 매장들을 관리하고 있습니다.",
+        "sector": "유통/패션/백화점",
+        "products": "의류, 신발, 액세서리, 패션용품",
         "competitors": [
-          "LF",
-          "삼성물산",
-          "한샘"
+          "삼성물산(패션부문)",
+          "현대백화점",
+          "롯데쇼핑"
         ]
       }
     },
@@ -614,47 +518,47 @@
       "stock_code": "013580",
       "name": "계룡건설",
       "sector_raw": "코스피",
-      "mktcap_eok": 2403.4406,
-      "close": 26950.0,
-      "per": 1.7922,
-      "pbr": 0.2571,
+      "mktcap_eok": 2354.3908,
+      "close": 26400.0,
+      "per": 1.7556,
+      "pbr": 0.2519,
       "roe_3y_avg": 7.9982,
       "debt_ratio": 144.8921,
-      "div_yield": 2.5975,
+      "div_yield": 2.6516,
       "payout_ratio_pct": 6.25,
-      "score": 0.6454,
+      "score": 0.6459,
       "profile": {
-        "business": "계룡건설은 건설업을 영위하는 기업으로, 건축, 토목 등 다양한 건설 프로젝트를 수행합니다. 주로 국내 건설시장에서 주택, 상업시설, 인프라 등의 건설사업을 진행하고 있습니다.",
-        "sector": "건설",
-        "products": "건설공사(주택, 상업시설, 토목)",
+        "business": "계룡건설은 건설업을 영위하는 기업으로, 건축, 토목 등 다양한 건설 프로젝트를 수행합니다.",
+        "sector": "건설업",
+        "products": "건축공사, 토목공사, 주택건설",
         "competitors": [
           "현대건설",
           "삼성물산",
-          "대우건설"
+          "대림산업"
         ]
       }
     },
     {
-      "stock_code": "005430",
-      "name": "한국공항",
-      "sector_raw": "코스피",
-      "mktcap_eok": 3115.6933,
-      "close": 98400.0,
-      "per": 7.9828,
-      "pbr": 0.7742,
-      "roe_3y_avg": 8.9748,
-      "debt_ratio": 33.3124,
-      "div_yield": 0.9815,
-      "payout_ratio_pct": 7.5,
-      "score": 0.6357,
+      "stock_code": "461300",
+      "name": "아이스크림미디어",
+      "sector_raw": "코스닥",
+      "mktcap_eok": 2373.7009,
+      "close": 17760.0,
+      "per": 4.8201,
+      "pbr": 1.2044,
+      "roe_3y_avg": 25.7315,
+      "debt_ratio": 29.4344,
+      "div_yield": 8.2698,
+      "payout_ratio_pct": 39.92,
+      "score": 0.6452,
       "profile": {
-        "business": "한국공항은 국내 주요 공항의 운영 및 관리를 담당하는 기업입니다. 항공여객 및 화물 터미널 운영, 공항 시설 관리, 부대사업 등을 수행합니다.",
-        "sector": "운송/물류 - 공항운영",
-        "products": "항공여객 서비스, 항공화물 처리, 공항 부대시설 운영",
+        "business": "아이스크림미디어는 디지털 광고 및 마케팅 서비스를 제공하는 기업입니다. 모바일 광고 플랫폼과 프로그래매틱 광고 솔루션을 통해 광고주와 매체사를 연결합니다.",
+        "sector": "광고/마케팅",
+        "products": "아이스크림 광고 플랫폼",
         "competitors": [
-          "인천국제공항",
-          "김포공항",
-          "부산신항"
+          "메디아젠",
+          "팝콘미디어",
+          "AD4U"
         ]
       }
     },
@@ -662,15 +566,15 @@
       "stock_code": "009970",
       "name": "영원무역홀딩스",
       "sector_raw": "코스피",
-      "mktcap_eok": 20418.5835,
-      "close": 166800.0,
-      "per": 14.4455,
-      "pbr": 2.598,
+      "mktcap_eok": 19451.5163,
+      "close": 158900.0,
+      "per": 13.7614,
+      "pbr": 2.4749,
       "roe_3y_avg": 16.2432,
       "debt_ratio": 10.1275,
-      "div_yield": 3.7375,
+      "div_yield": 3.9233,
       "payout_ratio_pct": 20.8,
-      "score": 0.6343,
+      "score": 0.6375,
       "profile": {
         "business": "의류 및 패션 제품의 제조, 수입, 판매를 주력으로 하는 기업입니다. 자체 브랜드 운영과 함께 해외 브랜드의 수입 유통을 담당하고 있습니다.",
         "sector": "섬유/의류",
@@ -683,18 +587,42 @@
       }
     },
     {
+      "stock_code": "005430",
+      "name": "한국공항",
+      "sector_raw": "코스피",
+      "mktcap_eok": 3080.8634,
+      "close": 97300.0,
+      "per": 7.8936,
+      "pbr": 0.7655,
+      "roe_3y_avg": 8.9748,
+      "debt_ratio": 33.3124,
+      "div_yield": 0.9926,
+      "payout_ratio_pct": 7.5,
+      "score": 0.6359,
+      "profile": {
+        "business": "한국공항은 국내 주요 공항의 운영 및 관리를 담당하는 공기업입니다. 항공여객 및 화물 터미널 운영, 항공사 지원 서비스 등을 제공합니다.",
+        "sector": "운송/공항 운영",
+        "products": "항공 여객 터미널, 화물 터미널, 공항 시설 관리 서비스",
+        "competitors": [
+          "인천국제공항",
+          "김포공항",
+          "부산신항공"
+        ]
+      }
+    },
+    {
       "stock_code": "005720",
       "name": "넥센",
       "sector_raw": "코스피",
-      "mktcap_eok": 3536.2097,
-      "close": 6730.0,
-      "per": 8.394,
-      "pbr": 0.4924,
+      "mktcap_eok": 3467.9025,
+      "close": 6600.0,
+      "per": 8.2318,
+      "pbr": 0.4829,
       "roe_3y_avg": 5.208,
       "debt_ratio": 18.4802,
-      "div_yield": 2.5737,
+      "div_yield": 2.6244,
       "payout_ratio_pct": 9.98,
-      "score": 0.634,
+      "score": 0.6352,
       "profile": {
         "business": "넥센은 타이어 제조 및 판매를 주력으로 하는 기업입니다. 자동차용 타이어, 이륜차용 타이어 등 다양한 타이어 제품을 생산하여 국내외 시장에 공급하고 있습니다.",
         "sector": "자동차부품/타이어",
@@ -707,138 +635,18 @@
       }
     },
     {
-      "stock_code": "260970",
-      "name": "에스앤디",
-      "sector_raw": "코스닥",
-      "mktcap_eok": 1562.0872,
-      "close": 54000.0,
-      "per": 6.9142,
-      "pbr": 1.7865,
-      "roe_3y_avg": 20.773,
-      "debt_ratio": 41.982,
-      "div_yield": 3.3148,
-      "payout_ratio_pct": 25.13,
-      "score": 0.6323,
-      "profile": {
-        "business": "에스앤디는 반도체 검사 및 측정 장비를 제조·판매하는 기업입니다. 반도체 제조 공정에서 품질 관리와 불량 검사에 필요한 검사 장비를 공급합니다.",
-        "sector": "반도체 장비",
-        "products": "반도체 검사장비, 측정장비",
-        "competitors": [
-          "케이씨텍",
-          "세미엔지니어링",
-          "큐피스"
-        ]
-      }
-    },
-    {
-      "stock_code": "002380",
-      "name": "KCC",
-      "sector_raw": "코스피",
-      "mktcap_eok": 37722.8134,
-      "close": 439000.0,
-      "per": 1.7303,
-      "pbr": 0.4203,
-      "roe_3y_avg": 13.9643,
-      "debt_ratio": 74.2287,
-      "div_yield": 2.9243,
-      "payout_ratio_pct": 7.17,
-      "score": 0.6319,
-      "profile": {
-        "business": "건설용 자재, 도료 및 화학제품을 제조·판매하는 기업입니다. 건축 내외장재, 방수재, 단열재 등 다양한 건설자재를 생산하며 국내 건설시장에서 주요 공급업체 역할을 하고 있습니다.",
-        "sector": "건설/화학",
-        "products": "건설용 도료, 방수재, 단열재, 건축자재",
-        "competitors": [
-          "삼화페인트",
-          "칠보페인트",
-          "정선화학"
-        ]
-      }
-    },
-    {
-      "stock_code": "214320",
-      "name": "이노션",
-      "sector_raw": "코스피",
-      "mktcap_eok": 6652.0,
-      "close": 16630.0,
-      "per": 5.8895,
-      "pbr": 0.8021,
-      "roe_3y_avg": 10.3566,
-      "debt_ratio": 46.5149,
-      "div_yield": 7.0655,
-      "payout_ratio_pct": 51.2,
-      "score": 0.6304,
-      "profile": {
-        "business": "이노션은 광고 대행 및 마케팅 서비스를 제공하는 기업입니다. 디지털 마케팅, 미디어 플래닝 및 구매 등 통합 광고 서비스를 중심으로 사업을 영위하고 있습니다.",
-        "sector": "광고/마케팅",
-        "products": "광고 대행 서비스, 디지털 마케팅",
-        "competitors": [
-          "SK플래닛",
-          "CJ올리브영",
-          "현대일렉트로닉스"
-        ]
-      }
-    },
-    {
-      "stock_code": "069260",
-      "name": "TKG휴켐스",
-      "sector_raw": "코스피",
-      "mktcap_eok": 4243.1974,
-      "close": 10380.0,
-      "per": 6.9648,
-      "pbr": 0.4754,
-      "roe_3y_avg": 10.6611,
-      "debt_ratio": 21.9162,
-      "div_yield": 9.0429,
-      "payout_ratio_pct": 64.8,
-      "score": 0.63,
-      "profile": {
-        "business": "TKG휴켐스는 화학 제품 제조 및 판매를 주력으로 하는 기업입니다. 산업용 화학품, 기능성 화학품 등을 생산하여 다양한 산업 분야에 공급하고 있습니다.",
-        "sector": "화학",
-        "products": "산업용 화학품, 기능성 화학제품",
-        "competitors": [
-          "LG화학",
-          "롯데케미칼",
-          "한화솔루션"
-        ]
-      }
-    },
-    {
-      "stock_code": "340570",
-      "name": "티앤엘",
-      "sector_raw": "코스닥",
-      "mktcap_eok": 4788.8958,
-      "close": 29800.0,
-      "per": 12.0743,
-      "pbr": 2.0463,
-      "roe_3y_avg": 22.3925,
-      "debt_ratio": 10.3618,
-      "div_yield": 2.5112,
-      "payout_ratio_pct": 31.6,
-      "score": 0.63,
-      "profile": {
-        "business": "티앤엘은 의류 및 패션 사업을 영위하는 기업입니다. 자체 브랜드 의류 제품의 기획, 디자인, 제조, 판매를 주력으로 하고 있습니다.",
-        "sector": "섬유·의류",
-        "products": "의류, 패션 제품",
-        "competitors": [
-          "이랜드월드",
-          "한섬",
-          "대한유화"
-        ]
-      }
-    },
-    {
       "stock_code": "035510",
       "name": "신세계 I&C",
       "sector_raw": "코스피",
-      "mktcap_eok": 2258.2986,
-      "close": 16650.0,
-      "per": 7.7158,
-      "pbr": 0.52,
+      "mktcap_eok": 2129.4467,
+      "close": 15700.0,
+      "per": 7.2756,
+      "pbr": 0.4903,
       "roe_3y_avg": 7.5737,
       "debt_ratio": 34.2448,
-      "div_yield": 3.26,
+      "div_yield": 3.4572,
       "payout_ratio_pct": 26.0,
-      "score": 0.6296,
+      "score": 0.6345,
       "profile": {
         "business": "신세계 I&C는 신세계그룹의 IT·통신 계열사로, 신세계백화점, 이마트 등 그룹 계열사를 위한 정보통신 기술 및 서비스를 제공합니다. 소매유통업의 디지털화와 IT 인프라 구축을 지원하는 사업을 영위하고 있습니다.",
         "sector": "정보기술(IT) 서비스",
@@ -851,26 +659,74 @@
       }
     },
     {
-      "stock_code": "114810",
-      "name": "한솔아이원스",
-      "sector_raw": "코스닥",
-      "mktcap_eok": 2226.1251,
-      "close": 7910.0,
-      "per": 7.0259,
-      "pbr": 0.9876,
-      "roe_3y_avg": 10.661,
-      "debt_ratio": 24.3008,
-      "div_yield": 0.0,
-      "payout_ratio_pct": 0.0,
-      "score": 0.6285,
+      "stock_code": "002380",
+      "name": "KCC",
+      "sector_raw": "코스피",
+      "mktcap_eok": 37894.6714,
+      "close": 441000.0,
+      "per": 1.7382,
+      "pbr": 0.4223,
+      "roe_3y_avg": 13.9643,
+      "debt_ratio": 74.2287,
+      "div_yield": 2.911,
+      "payout_ratio_pct": 7.17,
+      "score": 0.6315,
       "profile": {
-        "business": "한솔아이원스는 전자제품 제조 및 판매를 주요 사업으로 영위하는 기업입니다. 디지털 디스플레이, 광학 부품 등 전자 부품 제조 및 판매가 주된 사업입니다.",
-        "sector": "전자/전기",
-        "products": "LCD 모듈, 디지털 디스플레이, 광학 부품",
+        "business": "KCC는 건설, 화학, 전자재료 등 다양한 사업을 영위하는 종합 화학기업입니다. 페인트, 코팅제, 디스플레이 소재 등을 생산하며 국내외 시장에서 경쟁력을 갖추고 있습니다.",
+        "sector": "화학",
+        "products": "건축용 페인트, 산업용 도료, 디스플레이 소재, 자동차용 코팅제",
         "competitors": [
-          "LG전자",
-          "삼성전자",
-          "소니"
+          "삼화페인트",
+          "칠한화학",
+          "현대페인트"
+        ]
+      }
+    },
+    {
+      "stock_code": "306200",
+      "name": "세아제강",
+      "sector_raw": "코스피",
+      "mktcap_eok": 3176.656,
+      "close": 112000.0,
+      "per": 6.8029,
+      "pbr": 0.2748,
+      "roe_3y_avg": 11.3899,
+      "debt_ratio": 72.7239,
+      "div_yield": 4.9108,
+      "payout_ratio_pct": 52.0,
+      "score": 0.631,
+      "profile": {
+        "business": "세아제강은 특수강과 합금강 등 고급 철강 제품을 생산하는 철강 제조업체입니다. 자동차, 기계, 항공우주 등 다양한 산업에 필요한 고부가가치 강재를 공급합니다.",
+        "sector": "철강/소재",
+        "products": "특수강, 합금강, 봉강, 강선",
+        "competitors": [
+          "포스코",
+          "동국제강",
+          "현대제철"
+        ]
+      }
+    },
+    {
+      "stock_code": "214320",
+      "name": "이노션",
+      "sector_raw": "코스피",
+      "mktcap_eok": 6636.0,
+      "close": 16590.0,
+      "per": 5.8754,
+      "pbr": 0.8001,
+      "roe_3y_avg": 10.3566,
+      "debt_ratio": 46.5149,
+      "div_yield": 7.0826,
+      "payout_ratio_pct": 51.2,
+      "score": 0.6301,
+      "profile": {
+        "business": "이노션은 광고 대행 및 마케팅 서비스를 제공하는 기업입니다. 디지털 마케팅, 미디어 플래닝 및 구매 등 통합 광고 서비스를 중심으로 사업을 영위하고 있습니다.",
+        "sector": "광고/마케팅",
+        "products": "광고 대행 서비스, 디지털 마케팅",
+        "competitors": [
+          "SK플래닛",
+          "CJ올리브영",
+          "현대일렉트로닉스"
         ]
       }
     },
@@ -878,15 +734,15 @@
       "stock_code": "025540",
       "name": "한국단자",
       "sector_raw": "코스피",
-      "mktcap_eok": 5512.675,
-      "close": 54500.0,
-      "per": 6.9011,
-      "pbr": 0.5726,
+      "mktcap_eok": 5350.835,
+      "close": 52900.0,
+      "per": 6.6985,
+      "pbr": 0.5557,
       "roe_3y_avg": 8.4067,
       "debt_ratio": 34.7529,
-      "div_yield": 5.8716,
+      "div_yield": 6.0491,
       "payout_ratio_pct": 30.49,
-      "score": 0.6278,
+      "score": 0.63,
       "profile": {
         "business": "한국단자는 전자제품에 사용되는 커넥터, 단자, 접속부품 등을 제조하는 전자부품 회사입니다. 자동차, 통신, 가전 등 다양한 산업용 전자부품을 공급하고 있습니다.",
         "sector": "전자부품",
@@ -899,18 +755,90 @@
       }
     },
     {
+      "stock_code": "069260",
+      "name": "TKG휴켐스",
+      "sector_raw": "코스피",
+      "mktcap_eok": 4251.3732,
+      "close": 10400.0,
+      "per": 6.9782,
+      "pbr": 0.4763,
+      "roe_3y_avg": 10.6611,
+      "debt_ratio": 21.9162,
+      "div_yield": 9.0256,
+      "payout_ratio_pct": 64.8,
+      "score": 0.6296,
+      "profile": {
+        "business": "TKG휴켐스는 화학 제품 제조 및 판매를 주력으로 하는 기업입니다. 산업용 화학품과 특수화학품을 생산하여 다양한 산업 분야에 공급합니다.",
+        "sector": "화학",
+        "products": "산업용 화학품, 특수화학품",
+        "competitors": [
+          "LG화학",
+          "SK케미칼",
+          "한화Q&C"
+        ]
+      }
+    },
+    {
+      "stock_code": "472850",
+      "name": "폰드그룹",
+      "sector_raw": "코스닥",
+      "mktcap_eok": 2061.0651,
+      "close": 3580.0,
+      "per": 5.1632,
+      "pbr": 0.8371,
+      "roe_3y_avg": 9.161,
+      "debt_ratio": 65.1646,
+      "div_yield": 4.3929,
+      "payout_ratio_pct": 26.2,
+      "score": 0.6292,
+      "profile": {
+        "business": "폰드그룹은 통신 및 네트워크 솔루션 사업을 영위하는 기업입니다. 통신장비 판매 및 네트워크 구축 관련 사업을 주로 운영합니다.",
+        "sector": "정보통신",
+        "products": "통신장비, 네트워크 솔루션",
+        "competitors": [
+          "KT",
+          "SKT",
+          "LG유플러스"
+        ]
+      }
+    },
+    {
+      "stock_code": "037460",
+      "name": "삼지전자",
+      "sector_raw": "코스닥",
+      "mktcap_eok": 3957.2416,
+      "close": 24250.0,
+      "per": 12.77,
+      "pbr": 1.9756,
+      "roe_3y_avg": 10.8924,
+      "debt_ratio": 35.4854,
+      "div_yield": 2.0673,
+      "payout_ratio_pct": 10.8,
+      "score": 0.6291,
+      "profile": {
+        "business": "삼지전자는 반도체 및 전자부품 제조업체입니다. 주로 반도체 소재, 전자부품 등을 생산하여 국내외 고객사에 공급하고 있습니다.",
+        "sector": "반도체/전자부품",
+        "products": "반도체 소재, 전자부품",
+        "competitors": [
+          "LG화학",
+          "롯데정밀화학",
+          "한화큐셀"
+        ]
+      }
+    },
+    {
       "stock_code": "041830",
       "name": "인바디",
       "sector_raw": "코스닥",
-      "mktcap_eok": 5972.0307,
-      "close": 44300.0,
-      "per": 14.4992,
-      "pbr": 1.9152,
+      "mktcap_eok": 5850.7028,
+      "close": 43400.0,
+      "per": 14.2047,
+      "pbr": 1.8763,
       "roe_3y_avg": 13.4484,
       "debt_ratio": 8.2585,
-      "div_yield": 1.3402,
+      "div_yield": 1.368,
       "payout_ratio_pct": 26.69,
-      "score": 0.6275,
+      "score": 0.629,
       "profile": {
         "business": "인바디는 생체 임피던스 분석(BIA) 기술을 기반으로 신체 조성 분석 기기를 개발 및 판매하는 기업입니다. 의료, 피트니스, 웰빙 시설 등에 신체 구성 측정 솔루션을 제공합니다.",
         "sector": "의료기기/건강관리기기",
@@ -923,16 +851,88 @@
       }
     },
     {
+      "stock_code": "340570",
+      "name": "티앤엘",
+      "sector_raw": "코스닥",
+      "mktcap_eok": 4861.2113,
+      "close": 30250.0,
+      "per": 12.2566,
+      "pbr": 2.0772,
+      "roe_3y_avg": 22.3925,
+      "debt_ratio": 10.3618,
+      "div_yield": 2.4739,
+      "payout_ratio_pct": 31.6,
+      "score": 0.6286,
+      "profile": {
+        "business": "티앤엘은 의류 및 패션 소품 제조·판매 기업입니다. 주로 여성복과 액세서리 등을 생산하고 유통하며, 국내외 시장에서 활동하고 있습니다.",
+        "sector": "의류/패션",
+        "products": "여성복, 패션 액세서리",
+        "competitors": [
+          "아식스코리아",
+          "F&F",
+          "한섬"
+        ]
+      }
+    },
+    {
+      "stock_code": "092730",
+      "name": "네오팜",
+      "sector_raw": "코스닥",
+      "mktcap_eok": 3854.7314,
+      "close": 24050.0,
+      "per": 14.8326,
+      "pbr": 1.8716,
+      "roe_3y_avg": 13.9705,
+      "debt_ratio": 11.2133,
+      "div_yield": 3.043,
+      "payout_ratio_pct": 42.2,
+      "score": 0.6278,
+      "profile": {
+        "business": "네오팜은 동물용 의약품 및 사료첨가제를 개발·생산·판매하는 동물약품 전문 기업입니다. 축산업체를 대상으로 가축의 질병 예방 및 치료, 성장 촉진을 위한 제품을 공급하고 있습니다.",
+        "sector": "의약품/동물약품",
+        "products": "동물용 의약품, 사료첨가제, 가축용 주사제",
+        "competitors": [
+          "비에이그룹",
+          "대농",
+          "경아제약"
+        ]
+      }
+    },
+    {
+      "stock_code": "259960",
+      "name": "크래프톤",
+      "sector_raw": "코스피",
+      "mktcap_eok": 91420.1165,
+      "close": 201000.0,
+      "per": 10.3702,
+      "pbr": 1.2194,
+      "roe_3y_avg": 14.427,
+      "debt_ratio": 13.5461,
+      "div_yield": 1.0892,
+      "payout_ratio_pct": 13.6,
+      "score": 0.6278,
+      "profile": {
+        "business": "크래프톤은 온라인 멀티플레이어 게임 개발 및 운영을 주요 사업으로 하는 게임 회사입니다. 글로벌 시장을 중심으로 게임 개발, 퍼블리싱, 플랫폼 운영 등을 영위하고 있습니다.",
+        "sector": "게임/엔터테인먼트",
+        "products": "배틀그라운드(PUBG), 언리얼 엔진 기반 타이틀, 모바일 게임",
+        "competitors": [
+          "넷마블",
+          "넥슨",
+          "엔씨소프트"
+        ]
+      }
+    },
+    {
       "stock_code": "160980",
       "name": "싸이맥스",
       "sector_raw": "코스닥",
-      "mktcap_eok": 2414.2577,
-      "close": 22100.0,
-      "per": 9.636,
-      "pbr": 1.1189,
+      "mktcap_eok": 2397.8713,
+      "close": 21950.0,
+      "per": 9.5706,
+      "pbr": 1.1113,
       "roe_3y_avg": 8.4364,
       "debt_ratio": 25.9066,
-      "div_yield": 1.8101,
+      "div_yield": 1.8224,
       "payout_ratio_pct": 29.2,
       "score": 0.6275,
       "profile": {
@@ -947,98 +947,50 @@
       }
     },
     {
+      "stock_code": "453340",
+      "name": "현대그린푸드",
+      "sector_raw": "코스피",
+      "mktcap_eok": 6332.3525,
+      "close": 19960.0,
+      "per": 6.8307,
+      "pbr": 0.8533,
+      "roe_3y_avg": 9.8486,
+      "debt_ratio": 41.8207,
+      "div_yield": 3.4704,
+      "payout_ratio_pct": 25.21,
+      "score": 0.6263,
+      "profile": {
+        "business": "현대그린푸드는 식품 제조 및 유통을 주요 사업으로 영위하는 현대그룹 계열사입니다. 냉동식품, 간편식품 등 다양한 가공식품 생산과 판매를 담당하고 있습니다.",
+        "sector": "식품/음료",
+        "products": "냉동식품, 간편식품, 가공식품",
+        "competitors": [
+          "CJ제일제당",
+          "오뚜기",
+          "풀무원"
+        ]
+      }
+    },
+    {
       "stock_code": "206640",
       "name": "바디텍메드",
       "sector_raw": "코스닥",
-      "mktcap_eok": 2432.5459,
-      "close": 11310.0,
-      "per": 13.9748,
-      "pbr": 1.0265,
+      "mktcap_eok": 2451.903,
+      "close": 11400.0,
+      "per": 14.086,
+      "pbr": 1.0347,
       "roe_3y_avg": 12.0662,
       "debt_ratio": 15.947,
-      "div_yield": 1.3385,
+      "div_yield": 1.3279,
       "payout_ratio_pct": 13.8,
-      "score": 0.6273,
+      "score": 0.6261,
       "profile": {
-        "business": "의료기기 및 바이오 헬스케어 사업을 영위하는 기업으로, 체외진단기기와 의료용 소모품을 개발·제조·판매합니다. 혁신적인 의료기술 기반의 진단기기 솔루션을 제공하고 있습니다.",
+        "business": "바디텍메드는 의료기기 및 바이오헬스케어 분야의 기업입니다. 주로 체외진단기기, 의료용 소모품 등을 개발·제조·판매하고 있습니다.",
         "sector": "의료기기/바이오헬스케어",
-        "products": "체외진단기기, 의료용 소모품, 진단시약",
+        "products": "체외진단기기, 의료용 소모품",
         "competitors": [
-          "삼성메디슨",
-          "LG헬스케어",
-          "지엔씨바이오"
-        ]
-      }
-    },
-    {
-      "stock_code": "037460",
-      "name": "삼지전자",
-      "sector_raw": "코스닥",
-      "mktcap_eok": 4104.1083,
-      "close": 25150.0,
-      "per": 13.244,
-      "pbr": 2.0489,
-      "roe_3y_avg": 10.8924,
-      "debt_ratio": 35.4854,
-      "div_yield": 1.9934,
-      "payout_ratio_pct": 10.8,
-      "score": 0.6269,
-      "profile": {
-        "business": "삼지전자는 반도체 및 전자부품 제조업체입니다. 디스플레이 패널, 반도체 소재, 전자부품 등을 생산하며 국내외 전자기업에 공급하고 있습니다.",
-        "sector": "전자부품",
-        "products": "반도체 소재, 디스플레이 관련 부품, 전자부품",
-        "competitors": [
-          "LG화학",
-          "SK머터리얼즈",
-          "삼성SDI"
-        ]
-      }
-    },
-    {
-      "stock_code": "259960",
-      "name": "크래프톤",
-      "sector_raw": "코스피",
-      "mktcap_eok": 93466.8355,
-      "close": 205500.0,
-      "per": 10.6023,
-      "pbr": 1.2467,
-      "roe_3y_avg": 14.427,
-      "debt_ratio": 13.5461,
-      "div_yield": 1.0654,
-      "payout_ratio_pct": 13.6,
-      "score": 0.6267,
-      "profile": {
-        "business": "크래프톤은 온라인 멀티플레이어 게임 개발 및 운영을 주요 사업으로 하는 게임 회사입니다. 글로벌 시장을 중심으로 게임 개발, 퍼블리싱, 플랫폼 운영 등을 영위하고 있습니다.",
-        "sector": "게임/엔터테인먼트",
-        "products": "배틀그라운드(PUBG), 언리얼 엔진 기반 타이틀, 모바일 게임",
-        "competitors": [
-          "넷마블",
-          "넥슨",
-          "엔씨소프트"
-        ]
-      }
-    },
-    {
-      "stock_code": "002810",
-      "name": "삼영무역",
-      "sector_raw": "코스피",
-      "mktcap_eok": 3822.6582,
-      "close": 20700.0,
-      "per": 9.9398,
-      "pbr": 0.8287,
-      "roe_3y_avg": 8.2955,
-      "debt_ratio": 7.8265,
-      "div_yield": 5.4852,
-      "payout_ratio_pct": 35.8,
-      "score": 0.6263,
-      "profile": {
-        "business": "삼영무역은 주로 무역업을 영위하는 기업입니다. 의류, 섬유, 잡화 등 다양한 상품의 수입 및 판매를 주요 사업으로 하고 있습니다.",
-        "sector": "도매 및 무역업",
-        "products": "의류, 섬유, 잡화 등 수입 의류 및 생활용품",
-        "competitors": [
-          "대한통운",
-          "CJ대한통운",
-          "한진"
+          "삼성메드슨",
+          "LG생명과학",
+          "오스템임플란트"
         ]
       }
     },
@@ -1046,15 +998,15 @@
       "stock_code": "100120",
       "name": "뷰웍스",
       "sector_raw": "코스닥",
-      "mktcap_eok": 2534.4236,
-      "close": 28250.0,
-      "per": 7.8374,
-      "pbr": 1.0144,
+      "mktcap_eok": 2498.538,
+      "close": 27850.0,
+      "per": 7.7264,
+      "pbr": 1.0,
       "roe_3y_avg": 8.8347,
       "debt_ratio": 38.6932,
-      "div_yield": 2.4424,
+      "div_yield": 2.4774,
       "payout_ratio_pct": 28.2,
-      "score": 0.6248,
+      "score": 0.6259,
       "profile": {
         "business": "뷰웍스는 디스플레이 검사 장비 및 자동화 검사 솔루션을 개발·제조하는 기업입니다. LCD, OLED 등 각종 디스플레이 패널의 품질검사와 결함 검출을 위한 머신비전 시스템을 공급합니다.",
         "sector": "반도체·디스플레이 검사장비",
@@ -1067,98 +1019,50 @@
       }
     },
     {
-      "stock_code": "110990",
-      "name": "디아이티",
-      "sector_raw": "코스닥",
-      "mktcap_eok": 2540.16,
-      "close": 13440.0,
-      "per": 8.0564,
-      "pbr": 0.9446,
-      "roe_3y_avg": 10.9189,
-      "debt_ratio": 14.9449,
-      "div_yield": 3.0663,
-      "payout_ratio_pct": 25.6,
-      "score": 0.6247,
-      "profile": {
-        "business": "디아이티는 반도체 검사 및 측정 장비를 제조하는 기업입니다. 반도체 제조 공정에서 품질 검사와 측정이 필요한 장비를 공급하고 있습니다.",
-        "sector": "반도체장비",
-        "products": "반도체 검사장비, 측정장비",
-        "competitors": [
-          "KLA",
-          "Applied Materials",
-          "Cohu"
-        ]
-      }
-    },
-    {
       "stock_code": "036620",
       "name": "감성코퍼레이션",
       "sector_raw": "코스닥",
-      "mktcap_eok": 2632.3452,
-      "close": 2950.0,
-      "per": 7.4846,
-      "pbr": 1.995,
+      "mktcap_eok": 2574.3444,
+      "close": 2885.0,
+      "per": 7.3197,
+      "pbr": 1.9511,
       "roe_3y_avg": 27.8255,
       "debt_ratio": 49.4081,
       "div_yield": 0.0,
       "payout_ratio_pct": 0.0,
-      "score": 0.6245,
+      "score": 0.6255,
       "profile": {
-        "business": "감성코퍼레이션은 의류 및 패션 소품 제조·판매를 주력으로 하는 기업입니다. 자체 브랜드 운영 및 도매 판매를 통해 사업을 영위하고 있습니다.",
-        "sector": "의류/패션",
+        "business": "감성코퍼레이션은 의류 및 패션 소품 제조·판매를 주력 사업으로 하는 기업입니다. 자체 브랜드를 통해 국내외 시장에서 의류 제품을 유통하고 있습니다.",
+        "sector": "섬유·의류",
         "products": "의류, 패션 소품",
         "competitors": [
-          "LF",
-          "삼성물산",
-          "현대백화점"
+          "F&F",
+          "삼성물산 패션부문",
+          "현대홈쇼핑"
         ]
       }
     },
     {
-      "stock_code": "453340",
-      "name": "현대그린푸드",
-      "sector_raw": "코스피",
-      "mktcap_eok": 6487.8061,
-      "close": 20450.0,
-      "per": 6.9984,
-      "pbr": 0.8743,
-      "roe_3y_avg": 9.8486,
-      "debt_ratio": 41.8207,
-      "div_yield": 3.3873,
-      "payout_ratio_pct": 25.21,
+      "stock_code": "114810",
+      "name": "한솔아이원스",
+      "sector_raw": "코스닥",
+      "mktcap_eok": 2316.1832,
+      "close": 8230.0,
+      "per": 7.3101,
+      "pbr": 1.0276,
+      "roe_3y_avg": 10.661,
+      "debt_ratio": 24.3008,
+      "div_yield": 0.0,
+      "payout_ratio_pct": 0.0,
       "score": 0.6245,
       "profile": {
-        "business": "현대그린푸드는 현대자동차그룹 계열의 식품회사로, 돈까스, 스테이크 등 육가공식품 및 도시락, 편의점 도시락 등 간편식품을 제조·판매합니다. B2B 급식 및 외식업체 공급과 함께 소매 채널 판매를 병행합니다.",
-        "sector": "식품 / 식품가공",
-        "products": "현대그린푸드 돈까스, 스테이크, 편의점 도시락, 급식용 가공육",
+        "business": "한솔아이원스는 디지털 인쇄 및 이미징 솔루션을 제공하는 회사입니다. 산업용 잉크젯 프린터와 관련 소재, 소프트웨어를 개발 및 판매하고 있습니다.",
+        "sector": "정보기술/전자기기 제조",
+        "products": "산업용 디지털 프린팅 솔루션, 잉크젯 프린터",
         "competitors": [
-          "아워홈",
-          "현지푸드",
-          "롯데칠성"
-        ]
-      }
-    },
-    {
-      "stock_code": "054950",
-      "name": "제이브이엠",
-      "sector_raw": "코스닥",
-      "mktcap_eok": 3342.8551,
-      "close": 27650.0,
-      "per": 11.0345,
-      "pbr": 1.4069,
-      "roe_3y_avg": 12.8867,
-      "debt_ratio": 25.9808,
-      "div_yield": 2.2397,
-      "payout_ratio_pct": 26.4,
-      "score": 0.6232,
-      "profile": {
-        "business": "제이브이엠은 자동차 부품 및 부시스템 제조업체입니다. 엔진, 변속기, 섀시 등 자동차의 핵심 부품을 생산하며 국내외 자동차 제조사에 공급합니다.",
-        "sector": "자동차 부품",
-        "products": "자동차 엔진부품, 변속기부품, 섀시부품",
-        "competitors": [
-          "만도",
-          "현대모비스",
-          "한온시스템"
+          "캐논",
+          "제록스",
+          "HP"
         ]
       }
     },
@@ -1166,15 +1070,15 @@
       "stock_code": "103140",
       "name": "풍산",
       "sector_raw": "코스피",
-      "mktcap_eok": 14824.8431,
-      "close": 52900.0,
-      "per": 8.0636,
-      "pbr": 0.6314,
+      "mktcap_eok": 14600.6488,
+      "close": 52100.0,
+      "per": 7.9417,
+      "pbr": 0.6219,
       "roe_3y_avg": 8.3585,
       "debt_ratio": 78.9461,
-      "div_yield": 3.1322,
+      "div_yield": 3.1803,
       "payout_ratio_pct": 31.6,
-      "score": 0.6228,
+      "score": 0.6235,
       "profile": {
         "business": "풍산은 비철금속 제련 및 가공을 주력으로 하는 기업입니다. 동, 아연, 납 등 비철금속을 생산하며 이를 기반으로 다양한 금속 제품을 제조 및 판매합니다.",
         "sector": "비철금속",
@@ -1187,50 +1091,146 @@
       }
     },
     {
-      "stock_code": "108380",
-      "name": "대양전기공업",
+      "stock_code": "110990",
+      "name": "디아이티",
       "sector_raw": "코스닥",
-      "mktcap_eok": 1687.6775,
-      "close": 17640.0,
-      "per": 6.6489,
-      "pbr": 0.6434,
-      "roe_3y_avg": 6.9947,
-      "debt_ratio": 19.3197,
-      "div_yield": 1.098,
-      "payout_ratio_pct": 7.5,
-      "score": 0.6227,
+      "mktcap_eok": 2579.85,
+      "close": 13650.0,
+      "per": 8.1822,
+      "pbr": 0.9593,
+      "roe_3y_avg": 10.9189,
+      "debt_ratio": 14.9449,
+      "div_yield": 3.0192,
+      "payout_ratio_pct": 25.6,
+      "score": 0.6233,
       "profile": {
-        "business": "대양전기공업은 전기 및 전자 기기 제조를 주력으로 하는 기업입니다. 산업용 전기기기, 제어 기기 등을 생산하고 있습니다.",
-        "sector": "전기전자기기 제조업",
-        "products": "산업용 전기기기, 제어기기, 배전함 등",
+        "business": "디아이티는 반도체 검사 및 측정 장비를 개발·제조하는 기업입니다. 반도체 제조 공정에서 품질 검사와 불량 검출에 필요한 검사 장비를 공급합니다.",
+        "sector": "반도체 장비",
+        "products": "반도체 검사 장비, 측정 장비",
         "competitors": [
-          "현대중공업",
-          "효성중공업",
-          "삼성전기"
+          "KLA",
+          "Cohu",
+          "LTX-Credence"
         ]
       }
     },
     {
-      "stock_code": "023590",
-      "name": "다우기술",
-      "sector_raw": "코스피",
-      "mktcap_eok": 14522.8932,
-      "close": 33550.0,
-      "per": 8.5648,
-      "pbr": 1.6921,
-      "roe_3y_avg": 12.4709,
-      "debt_ratio": 70.7603,
-      "div_yield": 5.3482,
-      "payout_ratio_pct": 15.4,
-      "score": 0.6218,
+      "stock_code": "011560",
+      "name": "세보엠이씨",
+      "sector_raw": "코스닥",
+      "mktcap_eok": 2274.1386,
+      "close": 22550.0,
+      "per": 5.7309,
+      "pbr": 0.8003,
+      "roe_3y_avg": 14.2012,
+      "debt_ratio": 61.9713,
+      "div_yield": 2.5711,
+      "payout_ratio_pct": 16.4,
+      "score": 0.6228,
       "profile": {
-        "business": "다우기술은 반도체 및 디스플레이 제조 공정에 필요한 특수 화학물질과 소재를 공급하는 기업입니다. 반도체, LCD, OLED 등 전자산업의 핵심 소재를 개발·판매하고 있습니다.",
-        "sector": "화학/신소재",
-        "products": "반도체용 고순도 화학물질, 디스플레이 소재, 전자산업용 특수 화학물질",
+        "business": "세보엠이씨는 반도체 및 전자부품 제조업체입니다. 반도체 패키징, 테스트 및 관련 전자부품 생산을 주요 사업으로 영위하고 있습니다.",
+        "sector": "전자부품/반도체",
+        "products": "반도체 패키징, 반도체 테스트 서비스, 전자부품",
         "competitors": [
-          "KMG화학",
-          "삼진화학",
-          "롯데정밀화학"
+          "엘티씨",
+          "테스나",
+          "케이씨씨"
+        ]
+      }
+    },
+    {
+      "stock_code": "002900",
+      "name": "TYM",
+      "sector_raw": "코스피",
+      "mktcap_eok": 2769.66,
+      "close": 6690.0,
+      "per": 5.2171,
+      "pbr": 0.5762,
+      "roe_3y_avg": 10.5609,
+      "debt_ratio": 71.7412,
+      "div_yield": 4.1738,
+      "payout_ratio_pct": 28.8,
+      "score": 0.6227,
+      "profile": {
+        "business": "TYM은 타이어 및 자동차 부품 제조업체입니다. 승용차, 트럭, 버스 등 다양한 차량용 타이어를 생산하고 판매하고 있습니다.",
+        "sector": "자동차부품 / 타이어 제조",
+        "products": "타이어 (승용차, 트럭, 버스용)",
+        "competitors": [
+          "한국타이어",
+          "금호타이어",
+          "넥센타이어"
+        ]
+      }
+    },
+    {
+      "stock_code": "054950",
+      "name": "제이브이엠",
+      "sector_raw": "코스닥",
+      "mktcap_eok": 3348.9001,
+      "close": 27700.0,
+      "per": 11.0544,
+      "pbr": 1.4094,
+      "roe_3y_avg": 12.8867,
+      "debt_ratio": 25.9808,
+      "div_yield": 2.2357,
+      "payout_ratio_pct": 26.4,
+      "score": 0.6226,
+      "profile": {
+        "business": "제이브이엠은 자동차 부품 및 부시스템 제조업체입니다. 엔진, 변속기, 섀시 등 자동차의 핵심 부품을 생산하며 국내외 자동차 제조사에 공급합니다.",
+        "sector": "자동차 부품",
+        "products": "자동차 엔진부품, 변속기부품, 섀시부품",
+        "competitors": [
+          "만도",
+          "현대모비스",
+          "한온시스템"
+        ]
+      }
+    },
+    {
+      "stock_code": "111770",
+      "name": "영원무역",
+      "sector_raw": "코스피",
+      "mktcap_eok": 27923.2105,
+      "close": 64600.0,
+      "per": 9.3291,
+      "pbr": 1.3099,
+      "roe_3y_avg": 14.4775,
+      "debt_ratio": 35.3333,
+      "div_yield": 3.2008,
+      "payout_ratio_pct": 18.2,
+      "score": 0.6216,
+      "profile": {
+        "business": "영원무역은 의류 및 패션 제품의 제조와 수출입을 주력으로 하는 기업입니다. 국내 및 해외 시장에서 의류 상품을 생산하고 판매하고 있습니다.",
+        "sector": "섬유/의류",
+        "products": "의류, 패션상품",
+        "competitors": [
+          "이그루",
+          "케이옐",
+          "삼영"
+        ]
+      }
+    },
+    {
+      "stock_code": "108380",
+      "name": "대양전기공업",
+      "sector_raw": "코스닥",
+      "mktcap_eok": 1706.8122,
+      "close": 17840.0,
+      "per": 6.7243,
+      "pbr": 0.6507,
+      "roe_3y_avg": 6.9947,
+      "debt_ratio": 19.3197,
+      "div_yield": 1.0856,
+      "payout_ratio_pct": 7.5,
+      "score": 0.6216,
+      "profile": {
+        "business": "전기 기계 및 기구 제조업체로, 산업용 전기 제품과 부품을 생산하고 있습니다. 전력 관련 장비 및 전기 기계 제조가 주요 사업입니다.",
+        "sector": "기계/전기전자",
+        "products": "산업용 전기 기계, 전기 부품",
+        "competitors": [
+          "현대전기",
+          "LS전선",
+          "효성"
         ]
       }
     }
